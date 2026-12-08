@@ -7,9 +7,26 @@ Chat with your PDFs / text / markdown files. The API key and model are set via `
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env        # put your GEMINI_API_KEY in it (never shown in the UI)
 streamlit run app.py
 ```
+
+## Outputs
+
+**User Interface (Streamlit)**
+Simple Ui that shows settings related to document data chunnks and an option document upload. 
+
+![Alt text](ui.png)
+
+**file selection and indexing**
+I have selected a document that contain basic concepts of Thermodynamics. 
+
+![Alt text](indexdoc.png)
+
+**chat with the agent**
+
+![Alt text](chatout1.png)
+
+![Alt text](chatout2.png)
 
 ## How it works
 1. **Ingest** – extract text (pypdf), split into overlapping chunks.
