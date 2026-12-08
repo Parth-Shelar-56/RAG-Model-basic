@@ -3,6 +3,10 @@
 Chat with your PDFs / text / markdown files. The API key and model are set via `.env` only (default model: `gemini-3.5-flash-lite`).
 (`gemini-embedding-001`); answers stream from a Gemini model with inline citations.
 
+## Important step before running the project
+Add a .env file.
+In that .env file add your Gemini API key in a variable "GEMINI_API_KEY"
+
 ## Run
 ```bash
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
