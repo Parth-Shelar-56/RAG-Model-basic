@@ -12,17 +12,17 @@ streamlit run app.py
 
 ## Outputs
 
-**User Interface (Streamlit)**
+**User Interface (Streamlit)** -
 Simple Ui that shows settings related to document data chunnks and an option document upload. 
 
 ![Alt text](ui.png)
 
-**file selection and indexing**
+**File selection and indexing** -
 I have selected a document that contain basic concepts of Thermodynamics. 
 
 ![Alt text](indexdoc.png)
 
-**chat with the agent**
+**Chat with the agent** -
 
 ![Alt text](chatout1.png)
 
