@@ -28,6 +28,15 @@ I have selected a document that contain basic concepts of Thermodynamics.
 
 ![Alt text](chatout2.png)
 
+## What I learned
+RAG is retrieval first, generation second. Answer quality depends mostly on chunking and retrieval, not the LLM. Chunk size and overlap noticeably change results.
+Embeddings need the right task type. Using RETRIEVAL_DOCUMENT for chunks and RETRIEVAL_QUERY for questions improves matching, and truncated embeddings must be normalized before cosine similarity.
+Grounding prompts reduce hallucination. Telling the model to answer only from the context, cite sources, and admit when it can't find an answer makes responses more trustworthy.
+Follow-up questions break naive retrieval. Adding the previous user turn to the search query helps "what about X?" style questions.
+Model names go stale. Hardcoding a model caused a 404 when Google retired it, so the model is now configurable via .env.
+Never expose secrets in the UI. API keys belong in environment variables, not in a text box.
+Streamlit reruns the whole script on every interaction, so state (chat history, vector store) must live in st.session_state.
+
 ## How it works
 1. **Ingest** – extract text (pypdf), split into overlapping chunks.
 2. **Embed** – `RETRIEVAL_DOCUMENT` embeddings, 768-dim, normalized.
